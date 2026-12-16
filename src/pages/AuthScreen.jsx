@@ -5,7 +5,7 @@ export default function AuthScreen({ onLogin, initialError }) {
   const [registering, setRegistering] = useState(false);
   const [passwordVisible, setPasswordVisible] = useState(false);
   const [form, setForm] = useState({ name: '', email: '', password: '', role: 'AUTHOR', editorInviteCode: '' });
-  const [error, setError] = useState(initialError || '');
+  const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
 
   function update(event) {
