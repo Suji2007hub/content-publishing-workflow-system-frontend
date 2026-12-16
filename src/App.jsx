@@ -24,7 +24,6 @@ export default function App() {
         if (active && user) setSession({ user });
       })
       .catch((error) => {
-        console.error('Error fetching session:', error);
         if (active) setSessionError(error.message);
       })
       .finally(() => {
